@@ -1,5 +1,12 @@
 # grounded-rag
 
+> **Part of `agentcore`: one agent runtime, four surfaces.** I built a small from-scratch agent runtime (a perceive, reason, guardrail, act, verify, remember loop) and ran four production surfaces on it. Each solves a different AI-reliability problem the same way: an AI system that refuses to do the wrong thing.
+>
+> - **[grounded-rag](https://github.com/pushkar-awate/grounded-rag): governed RAG that won't answer unsupported questions (this repo)**
+> - [jobfit-agent](https://github.com/pushkar-awate/jobfit-agent): an agent that won't invent experience you don't have
+> - [selfheal-mlops](https://github.com/pushkar-awate/selfheal-mlops): an MLOps controller that won't promote a worse model
+> - [agenteval](https://github.com/pushkar-awate/agenteval): a CI gate that won't ship a change that regresses the agent
+
 A retrieval-augmented QA system that cites its sources, declines to answer when the documents don't support it, and governs the answer for regulated settings. It ships with an evaluation harness, a regression gate, access-scoped retrieval, PII redaction, and a tamper-evident audit trail.
 
 Live demo: https://grounded-rag-pushkar.streamlit.app · Built by [Pushkar Awate](https://pushkar-awate.github.io)
